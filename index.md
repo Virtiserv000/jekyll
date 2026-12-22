@@ -39,12 +39,7 @@
 </head>
 <body class="wrap"><header>
 
-  [![Gem Version](https://badge.fury.io/rb/jekyll-theme-leap-day.svg)](https://badge.fury.io/rb/jekyll-theme-leap-day) // Jekyll {{ jekyll.version }} // {{ "now" | date: "%Y-%m-%d %H:%M:%S" }} // `jekyll.version`  {{ jekyll.version }} 
-{{ page.date | date: "%m/%d/%Y/%r" }}
- {{ site.time | date: '%B %d, %Y' }}
-{{ site.time }} `Latrice Monique Fitzpatrick`
- {{ site.title | default: site.github.repository_name }}
-  
+
   <div class="flexbox">
     <div class="center-on-mobiles">
       <h1>
